@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#09090B] text-[#EDEDED];
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Light mode palette overrides */
+  html.light body {
+    @apply bg-[#F8FAFC] text-[#0F172A];
+  }
+
+  html.light .bg-\[\#09090B\] {
+    background-color: #F8FAFC !important;
+  }
+  html.light .bg-\[\#0D0D11\] {
+    background-color: #F1F5F9 !important;
+  }
+  html.light .bg-\[\#121216\] {
+    background-color: #FFFFFF !important;
+  }
+  html.light .bg-\[\#18181E\],
+  html.light .bg-\[\#181822\],
+  html.light .bg-\[\#181820\] {
+    background-color: #F8FAFC !important;
+  }
+  html.light .border-white\/\[0\.08\],
+  html.light .border-white\/\[0\.06\],
+  html.light .border-white\/\[0\.1\] {
+    border-color: #E2E8F0 !important;
+  }
+  html.light .text-white {
+    color: #0F172A !important;
+  }
+  html.light .text-slate-300,
+  html.light .text-slate-200 {
+    color: #334155 !important;
+  }
+  html.light .text-slate-400 {
+    color: #64748B !important;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(124, 58, 237, 0.5);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
